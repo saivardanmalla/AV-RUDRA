@@ -472,6 +472,29 @@ const iv=$('#introVid');
 $('#skip').onclick=finish;document.body.style.overflow='hidden';
 if(iv){iv.addEventListener('ended',finish);iv.addEventListener('error',finish);iv.play().catch(()=>{iv.muted=true;iv.play().catch(()=>{});const u=document.createElement('button');u.textContent='Tap for sound';u.style.cssText='z-index:6;position:absolute;left:1.5rem;bottom:1.5rem;color:#fff;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.25);padding:.5rem 1rem;border-radius:999px;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(6px)';u.onclick=()=>{iv.muted=false;u.remove()};$('#loader').appendChild(u)})}
 window.addEventListener('load',()=>{if(lib())initAnim();else startHero()});
+/* ---- GTM dataLayer events (no PII) ---- */
+(function(){
+ window.dataLayer=window.dataLayer||[];
+ const track=(ev,d)=>window.dataLayer.push(Object.assign({event:ev},d||{}));
+ let formStarted=false;
+ const bf=$('#bf2');
+ if(bf){
+  bf.addEventListener('focusin',()=>{if(!formStarted){formStarted=true;track('enquiry_form_start')}},{once:true});
+  bf.addEventListener('submit',()=>{if(valid(0)&&valid(1))track('enquiry_form_complete',{service:$('#sv2').value||''})});
+ }
+ document.addEventListener('click',e=>{
+  const a=e.target.closest('a');
+  if(a){
+   const href=a.getAttribute('href')||'';
+   if(href==='#book')track('booking_cta_click');
+   else if(href.includes('wa.me'))track('whatsapp_click');
+   else if(href.includes('mail.google.com')||href.startsWith('mailto:'))track('email_click');
+   else if(href.startsWith('tel:'))track('phone_click');
+  }
+  if(e.target.closest('.ms figure'))track('gallery_view');
+  if(e.target.closest('.fm'))track('film_play');
+ },{passive:true});
+})();
 </script>
 </body>
 </html>
