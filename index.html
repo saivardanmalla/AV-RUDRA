@@ -20,7 +20,7 @@
     <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https:; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https: https://www.googletagmanager.com https://www.google-analytics.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests;">
     <title>AV Rudhra Studios | Wedding Photography &amp; Films</title>
-    <link rel="canonical" href="https://avrudrastudios.vercel.app/">
+    <link rel="canonical" href="https://avrudhrastudios.vercel.app/">
     <meta name="robots" content="index, follow">
     <link rel="icon" type="image/jpeg" href="logo.jpg">
     <link rel="apple-touch-icon" href="logo.jpg">
@@ -30,17 +30,17 @@
     <meta property="og:description"
         content="Every Frame. A Timeless Story. Luxury wedding photography, cinematic wedding films, portraits, and drone photography by AV Rudhra Studios.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://avrudrastudios.vercel.app/">
+    <meta property="og:url" content="https://avrudhrastudios.vercel.app/">
     <meta property="og:site_name" content="AV Rudhra Studios">
-    <meta property="og:image" content="https://avrudrastudios.vercel.app/logo.jpg">
+    <meta property="og:image" content="https://avrudhrastudios.vercel.app/logo.jpg">
     <meta property="og:image:alt" content="AV Rudhra Studios — Luxury Cinematic Photography &amp; Filmmaking">
     <meta property="og:locale" content="en_IN">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="AV Rudhra Studios | Wedding Photography &amp; Cinematic Films">
     <meta name="twitter:description" content="Every Frame. A Timeless Story.">
-    <meta name="twitter:image" content="https://avrudrastudios.vercel.app/logo.jpg">
+    <meta name="twitter:image" content="https://avrudhrastudios.vercel.app/logo.jpg">
     <script
-        type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://avrudrastudios.vercel.app/#organization","name":"AV Rudhra Studios","alternateName":["AV Rudhra Studios","AVRudhraStudios","AVRudhraStudios","avrudrastudios"],"description":"AV Rudhra Studios offers professional wedding photography, pre-wedding shoots, cinematography and videography.","url":"https://avrudrastudios.vercel.app/","logo":"https://avrudrastudios.vercel.app/logo.jpg","email":"avrudhrastudios@gmail.com","telephone":"+91-73821-98336","founder":{"@type":"Person","name":"Vamsi Krishna Tej"},"sameAs":["https://www.instagram.com/av_rudhra_studios/","https://www.youtube.com/@av_rudhra_studios"]},{"@type":"WebSite","@id":"https://avrudrastudios.vercel.app/#website","url":"https://avrudrastudios.vercel.app/","name":"AV Rudhra Studios","publisher":{"@id":"https://avrudrastudios.vercel.app/#organization"}},{"@type":"ImageObject","@id":"https://avrudrastudios.vercel.app/#logo","url":"https://avrudrastudios.vercel.app/logo.jpg","caption":"AV Rudhra Studios Logo"},{"@type":"Service","serviceType":"Wedding Photography, Cinematic Wedding Films, Pre-Wedding Photography, Portrait Photography, Drone Photography","provider":{"@id":"https://avrudrastudios.vercel.app/#organization"}}]}</script>
+        type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://avrudhrastudios.vercel.app/#organization","name":"AV Rudhra Studios","alternateName":["AV Rudhra Studios","AVRudhraStudios","AVRudhraStudios","avrudrastudios"],"description":"AV Rudhra Studios offers professional wedding photography, pre-wedding shoots, cinematography and videography.","url":"https://avrudhrastudios.vercel.app/","logo":"https://avrudhrastudios.vercel.app/logo.jpg","email":"avrudhrastudios@gmail.com","telephone":"+91-73821-98336","founder":{"@type":"Person","name":"Vamsi Krishna Tej"},"sameAs":["https://www.instagram.com/av_rudhra_studios/","https://www.youtube.com/@av_rudhra_studios"]},{"@type":"WebSite","@id":"https://avrudhrastudios.vercel.app/#website","url":"https://avrudhrastudios.vercel.app/","name":"AV Rudhra Studios","publisher":{"@id":"https://avrudhrastudios.vercel.app/#organization"}},{"@type":"ImageObject","@id":"https://avrudhrastudios.vercel.app/#logo","url":"https://avrudhrastudios.vercel.app/logo.jpg","caption":"AV Rudhra Studios Logo"},{"@type":"Service","serviceType":"Wedding Photography, Cinematic Wedding Films, Pre-Wedding Photography, Portrait Photography, Drone Photography","provider":{"@id":"https://avrudhrastudios.vercel.app/#organization"}}]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -121,6 +121,12 @@
         section {
             position: relative;
             padding: clamp(5rem, 12vw, 10rem) clamp(1.2rem, 5vw, 5rem)
+        }
+
+        section:not(#home):not(#portfolio),
+        footer {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 600px
         }
 
         .btn {
@@ -1654,7 +1660,7 @@
     <div id="co"></div>
 
     <div id="loader" role="status" aria-label="Loading">
-        <video id="introVid" src="intro.mp4" autoplay playsinline preload="auto"></video>
+        <video id="introVid" src="intro.mp4" autoplay muted playsinline preload="metadata"></video>
         <div id="flash"></div><button id="skip">Skip intro</button>
     </div>
 
@@ -1870,8 +1876,6 @@
         referrerpolicy="no-referrer"></script>
     <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous"
         referrerpolicy="no-referrer"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" crossorigin="anonymous"
-        referrerpolicy="no-referrer"></script>
     <script>
         /* ====== CONFIG: replace demo media and placeholders with real studio details ====== */
         const CONFIG = {
@@ -2030,7 +2034,7 @@
         }
         function initAnim() {
             gsap.registerPlugin(ScrollTrigger);
-            if (window.Lenis && fine && !RM) { window.lenis = new Lenis({ duration: 0.6, wheelMultiplier: 1.1 }); lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => lenis.raf(t * 1000)) }
+            ScrollTrigger.config({ limitCallbacks: true, ignoreMobileResize: true });
             if (RM) return;
             // pause offscreen marquee & filmstrip
             let dir = 1, mx = 0, mqVisible = true; const mq = $('#mq'), fsEl = $('.fs');
