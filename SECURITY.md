@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-The production deployment of **AV Rudra Studios** (`https://avrudrastudios.vercel.app/`) on the `main` branch is actively maintained.
+The production deployment of **AV Rudra Studios** (`https://avrudhrastudios.vercel.app/`) on the `main` branch is actively maintained.
 
 ## Reporting a Vulnerability
 

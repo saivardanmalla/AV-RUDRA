@@ -1,7 +1,7 @@
 # AV Rudra Studios — Final SEO Report
 
 ## 1. Executive Summary
-**AV Rudra Studios** (`https://avrudrastudios.vercel.app/`) has been audited and optimized for technical SEO, on-page SEO, local/AI search discoverability, performance, accessibility, and security while preserving the original luxury cinematic design and single-page architecture.
+**AV Rudra Studios** (`https://avrudhrastudios.vercel.app/`) has been audited and optimized for technical SEO, on-page SEO, local/AI search discoverability, performance, accessibility, and security while preserving the original luxury cinematic design and single-page architecture.
 
 ## 2. Status Summary
 - **Technical SEO (`robots.txt`, `sitemap.xml`, `404.html`, `canonical`, `robots` meta)**: **Completed**
@@ -24,6 +24,6 @@
 - `docs/SEO_GUIDE.md`, `docs/SEO_AUDIT_REPORT.md`, `docs/SEO_TEST_REPORT.md`, `docs/DEPLOYMENT_GUIDE.md`, `SEO_REPORT.md`.
 
 ## 4. Production Verification (Measured)
-- `https://avrudrastudios.vercel.app/` → **HTTP 200** (`X-Robots-Tag`: none)
-- `https://avrudrastudios.vercel.app/robots.txt` → **HTTP 200**
-- `https://avrudrastudios.vercel.app/sitemap.xml` → **HTTP 200**
+- `https://avrudhrastudios.vercel.app/` → **HTTP 200** (`X-Robots-Tag`: none)
+- `https://avrudhrastudios.vercel.app/robots.txt` → **HTTP 200**
+- `https://avrudhrastudios.vercel.app/sitemap.xml` → **HTTP 200**

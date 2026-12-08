@@ -3,7 +3,7 @@
 ## 1. Before Deploying
 - Add your real studio photographs to `images/` (`hero1.jpg`, `hero2.jpg`, `hero3.jpg`, `s0.jpg`–`s3.jpg`, `p0.jpg`–`p4.jpg`, etc.).
 - Add direct `.mp4` URLs to `CONFIG.videos` in `index.html` if using the Films section.
-- Confirm your final production domain (currently set to `https://avrudrastudios.vercel.app/` in `robots.txt` and `sitemap.xml`).
+- Confirm your final production domain (currently set to `https://avrudhrastudios.vercel.app/` in `robots.txt` and `sitemap.xml`).
 
 ## 2. Vercel Dashboard Configuration
 - **HTTPS**: Enabled automatically by Vercel.
