@@ -1,5 +1,2 @@
 User-agent: *
 Allow: /
-
-# Update with your final production domain if using a custom domain
-Sitemap: https://avrudhrastudios.vercel.app/sitemap.xml

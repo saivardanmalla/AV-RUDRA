@@ -2,45 +2,16 @@
 <html lang="en">
 
 <head>
-    <!-- Google Tag Manager -->
-    <script>(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-                'gtm.start':
-                    new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-        })(window, document, 'script', 'dataLayer', 'GTM-TFTG6KNK');</script>
-    <!-- End Google Tag Manager -->
     <meta charset="utf-8">
-    <meta name="google-site-verification" content="YsJyWxciJGqyY25trlJvNVybRIWpBIrlyisuhstc6Z4" />
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; media-src 'self' https:; frame-src https://maps.google.com https://www.google.com https://www.googletagmanager.com; connect-src 'self' https: https://www.googletagmanager.com https://www.google-analytics.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me; upgrade-insecure-requests;">
     <title>AV Rudhra Studios | Wedding Photography &amp; Films</title>
-    <link rel="canonical" href="https://avrudhrastudios.vercel.app/">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="noindex, nofollow">
     <link rel="icon" type="image/jpeg" href="logo.jpg">
     <link rel="apple-touch-icon" href="logo.jpg">
-    <meta name="description"
-        content="AV Rudhra Studios offers professional wedding photography, pre-wedding shoots, cinematography and videography. Explore our portfolio and request a quote.">
-    <meta property="og:title" content="AV Rudhra Studios | Wedding Photography &amp; Films">
-    <meta property="og:description"
-        content="Every Frame. A Timeless Story. Luxury wedding photography, cinematic wedding films, portraits, and drone photography by AV Rudhra Studios.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://avrudhrastudios.vercel.app/">
-    <meta property="og:site_name" content="AV Rudhra Studios">
-    <meta property="og:image" content="https://avrudhrastudios.vercel.app/logo.jpg">
-    <meta property="og:image:alt" content="AV Rudhra Studios — Luxury Cinematic Photography &amp; Filmmaking">
-    <meta property="og:locale" content="en_IN">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="AV Rudhra Studios | Wedding Photography &amp; Cinematic Films">
-    <meta name="twitter:description" content="Every Frame. A Timeless Story.">
-    <meta name="twitter:image" content="https://avrudhrastudios.vercel.app/logo.jpg">
-    <script
-        type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://avrudhrastudios.vercel.app/#organization","name":"AV Rudhra Studios","alternateName":["AV Rudhra Studios","AVRudhraStudios","AVRudhraStudios","avrudrastudios"],"description":"AV Rudhra Studios offers professional wedding photography, pre-wedding shoots, cinematography and videography.","url":"https://avrudhrastudios.vercel.app/","logo":"https://avrudhrastudios.vercel.app/logo.jpg","email":"avrudhrastudios@gmail.com","telephone":"+91-73821-98336","founder":{"@type":"Person","name":"Vamsi Krishna Tej"},"sameAs":["https://www.instagram.com/av_rudhra_studios/","https://www.youtube.com/@av_rudhra_studios"]},{"@type":"WebSite","@id":"https://avrudhrastudios.vercel.app/#website","url":"https://avrudhrastudios.vercel.app/","name":"AV Rudhra Studios","publisher":{"@id":"https://avrudhrastudios.vercel.app/#organization"}},{"@type":"ImageObject","@id":"https://avrudhrastudios.vercel.app/#logo","url":"https://avrudhrastudios.vercel.app/logo.jpg","caption":"AV Rudhra Studios Logo"},{"@type":"Service","serviceType":"Wedding Photography, Cinematic Wedding Films, Pre-Wedding Photography, Portrait Photography, Drone Photography","provider":{"@id":"https://avrudhrastudios.vercel.app/#organization"}}]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -66,7 +37,8 @@
         }
 
         html {
-            scroll-behavior: auto
+            scroll-behavior: auto;
+            overflow-x: hidden
         }
 
         body {
@@ -408,6 +380,13 @@
 
         .hc h1 .w span {
             display: inline-block
+        }
+
+        @media(max-width:600px) {
+            .hc .btn+.btn {
+                margin-left: 0;
+                margin-top: .7rem
+            }
         }
 
         .hc p {
@@ -1650,17 +1629,13 @@
 </head>
 
 <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TFTG6KNK" height="0" width="0"
-            style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
     <div id="prog"></div>
     <div class="grain" aria-hidden="true"></div>
     <div id="cd"></div>
     <div id="co"></div>
 
     <div id="loader" role="status" aria-label="Loading">
-        <video id="introVid" src="intro.mp4" autoplay muted playsinline preload="metadata"></video>
+        <video id="introVid" src="intro.mp4" autoplay playsinline preload="metadata"></video>
         <div id="flash"></div><button id="skip">Skip intro</button>
     </div>
 
@@ -1880,7 +1855,7 @@
         /* ====== CONFIG: replace demo media and placeholders with real studio details ====== */
         const CONFIG = {
             whatsapp: "917382198336",            // e.g. "919XXXXXXXXX" (country code + number, no +)
-            phone: "+91 73821 98336", head: "Vamsi Krishna Tej", waMsg: "Hello AV Rudhra Studios! I found your website and would like to know more about your photography and film services.", email: "avrudhrastudios@gmail.com", address: "https://maps.app.goo.gl/HWVuSR3NjvqFdgcYA", instagram: "https://www.instagram.com/av_rudhra_studios/", youtube: "https://www.youtube.com/@av_rudhra_studios", mapEmbed: "https://maps.google.com/maps?q=AV+Rudra+Studios&t=&z=15&ie=UTF8&iwloc=&output=embed",
+            phone: "+91 73821 98336", head: "Vamsi Krishna Tej", waMsg: "Hello AV Rudhra Studios! I found your website and would like to know more about your photography and film services.", email: "avrudhrastudios@gmail.com", address: "https://www.google.com/maps?q=16.0669114,80.5460264&z=17&hl=en", instagram: "https://www.instagram.com/av_rudhra_studios/", youtube: "https://www.youtube.com/@av_rudhra_studios", mapEmbed: "https://maps.google.com/maps?q=16.0669114,80.5460264&t=&z=17&ie=UTF8&iwloc=&output=embed",
             local: "images/",       // put your photos here as images/hero1.jpg, hero2.jpg, p0.jpg ... (names listed in README below)
             img: (s) => `${CONFIG.local}${s}.jpg`, // 1) your photo  2) demo photo  3) branded placeholder frame
             videos: ["", "", "", "", ""] // direct .mp4 URLs for the five films
@@ -1936,13 +1911,12 @@
         $('#ig').innerHTML = [0, 1, 2, 3, 4, 5].map(i => `<a href="#" class="igi" aria-label="Open Instagram"><img src="${I('i' + i, 500, 500)}" alt="" loading="lazy"></a>`).join('');
         $('#sv2').innerHTML = '<option value="">Select a service</option>' + SV.map(s => `<option>${s[0]}</option>`).join('');
         $('#yr').textContent = new Date().getFullYear();
-
         /* ---- config-driven contact ---- */
         const ph = t => `<em style="color:var(--gr)">${t} (add in CONFIG)</em>`;
         const mailBody = `Dear AV Rudhra Studios Team,\n\nI would love to connect with your team to capture my special moments through your photography and cinematic videography services.\n\nKindly share your available packages, pricing and availability based on the following requirements:\n\nEvent Details\n\n- Full Name:\n- Contact Number:\n- Event / Photography Type:\n- Preferred Date:\n- Event Location:\n- Estimated Budget:\n- Special Requirements:\n\nI look forward to exploring your creative services and turning my special moments into timeless memories.\n\nWarm regards,\n[Your Name]`;
         const C = CONFIG, tel = C.phone ? `<span>${C.phone}</span>` : ph('Phone'), ml = C.email ? `<a href="https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(C.email)}&su=${encodeURIComponent('Enquiry for Photography & Cinematic Videography Services')}&body=${encodeURIComponent(mailBody)}" target="_blank" rel="noopener">${C.email}</a>` : ph('Email');
         const hd = `<strong style="color:var(--gold);font-family:var(--serif);font-size:1.15em;letter-spacing:.03em">${C.head}</strong>`;
-        $('#ci').innerHTML = `<p><small>Studio</small><a href="${C.address}" target="_blank" rel="noopener" style="color:var(--gold);font-weight:500">AV Rudhra Studios &mdash; View Exact Location &rarr;</a></p><p><small>Phone</small>${tel}</p><p><small>Email</small>${ml}</p><p><small>Studio head</small>${hd}</p><p><small>WhatsApp</small>${C.whatsapp ? `<a href="https://wa.me/${C.whatsapp}?text=${encodeURIComponent(C.waMsg)}" target="_blank" rel="noopener">Chat on WhatsApp</a>` : ph('WhatsApp')}</p>`;
+        $('#ci').innerHTML = `<p><small>Studio</small><a href="${C.address}" target="_blank" rel="noopener" style="color:var(--gold);font-weight:500">AV Rudhra Studios, Ponnur &mdash; View Exact Location &rarr;</a></p><p><small>Phone</small>${tel}</p><p><small>Email</small>${ml}</p><p><small>Studio head</small>${hd}</p><p><small>WhatsApp</small>${C.whatsapp ? `<a href="https://wa.me/${C.whatsapp}?text=${encodeURIComponent(C.waMsg)}" target="_blank" rel="noopener">Chat on WhatsApp</a>` : ph('WhatsApp')}</p>`;
         $('#fci').innerHTML = `${hd}<br>${tel}<br>${ml}`;
         const igIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:.45rem"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>`;
         const ytIcon = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:.45rem"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>`;
@@ -2071,30 +2045,6 @@
         $('#skip').onclick = finish; document.body.style.overflow = 'hidden';
         if (iv) { iv.addEventListener('ended', finish); iv.addEventListener('error', finish); iv.play().catch(() => { iv.muted = true; iv.play().catch(() => { }); const u = document.createElement('button'); u.textContent = 'Tap for sound'; u.style.cssText = 'z-index:6;position:absolute;left:1.5rem;bottom:1.5rem;color:#fff;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.25);padding:.5rem 1rem;border-radius:999px;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(6px)'; u.onclick = () => { iv.muted = false; u.remove() }; $('#loader').appendChild(u) }) }
         window.addEventListener('load', () => { if (lib()) initAnim(); else startHero() });
-        /* ---- GTM dataLayer events (no PII) ---- */
-        (function () {
-            window.dataLayer = window.dataLayer || [];
-            const track = (ev, d) => window.dataLayer.push(Object.assign({ event: ev }, d || {}));
-            let formStarted = false;
-            const bf = $('#bf2');
-            if (bf) {
-                bf.addEventListener('focusin', () => { if (!formStarted) { formStarted = true; track('enquiry_form_start') } }, { once: true });
-                bf.addEventListener('submit', () => { if (valid(0) && valid(1)) track('enquiry_form_complete', { service: $('#sv2').value || '' }) });
-            }
-            document.addEventListener('click', e => {
-                const a = e.target.closest('a');
-                if (a) {
-                    const href = a.getAttribute('href') || '';
-                    if (href === '#book') track('booking_cta_click');
-                    else if (href.includes('wa.me')) track('whatsapp_click');
-                    else if (href.includes('mail.google.com') || href.startsWith('mailto:')) track('email_click');
-                    else if (href.startsWith('tel:')) track('phone_click');
-                }
-                if (e.target.closest('.ms figure')) track('gallery_view');
-                if (e.target.closest('.fm')) track('film_play');
-            }, { passive: true });
-        })();
     </script>
 </body>
-
 </html>
