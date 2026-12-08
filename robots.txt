@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://avrudhrastudios.vercel.app/sitemap.xml
