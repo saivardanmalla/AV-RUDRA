@@ -1657,7 +1657,7 @@
     </div>
 
     <nav id="nav">
-        <a href="#home" class="logo" aria-label="AV Rudhra Studios home"><img id="nvl" alt=""
+        <a href="#home" class="logo" aria-label="AV Rudhra Studios home"><img id="nvl" alt="AV Rudhra Studios Logo" width="64" height="64"
                 style="width:64px;height:64px;object-fit:contain">AV RUDHRA</a>
         <button id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
         <ul id="menu">
@@ -1915,7 +1915,7 @@
         /* ---- build content ---- */
         $('#nvl').src = 'logo.png'; $('#abA').src = I('portrait', 800, 1000); $('#abB').src = I('bts', 500, 500);
         $('#mq').innerHTML = ('WEDDINGS — PORTRAITS — CINEMATIC FILMS — FASHION — STORIES — MEMORIES — ').repeat(4);
-        $('#slides').innerHTML = [1, 2, 3].map(n => `<div class="slide"><img src="${I('hero' + n, 1920, 1200)}" alt="Demo cinematic image ${n}" ${n > 1 ? 'loading="lazy"' : ''}></div>`).join('');
+        $('#slides').innerHTML = [1, 2, 3].map(n => `<div class="slide"><img src="${I('hero' + n, 1920, 1200)}" alt="Demo cinematic image ${n}" ${n > 1 ? 'loading="lazy" decoding="async"' : 'fetchpriority="high" decoding="sync"'}></div>`).join('');
         $('#dots').innerHTML = '<i><b></b></i><i><b></b></i><i><b></b></i>';
         $('#sv').innerHTML = SV.map((s, i) => `<div class="sp${i ? '' : ' on'}" tabindex="0" role="button" aria-label="${s[0]}" data-i="${i}"><img src="${I('s' + i, 900, 1100)}" alt="" loading="lazy"><div class="nm">${s[0]}</div><div class="in"><h3>${s[0]}</h3><p>${s[1]}</p><button class="btn fill mag" data-svc="${i}">Explore Service</button></div></div>`).join('');
         $('#pf').innerHTML = PF.map((p, i) => `<div class="pi" tabindex="0" role="button" data-i="${i}" data-cur="VIEW" aria-label="${p[1]}"><img src="${I('p' + i, 1400, 1000)}" alt="${p[1]} (demo)" loading="lazy"><div class="cap"><small>${p[0]}</small><h3>${p[1]}</h3></div></div>`).join('');
