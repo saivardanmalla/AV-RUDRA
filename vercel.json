@@ -1,15 +1,15 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/wedding-photography", "destination": "/wedding-photography-ponnur.html" },
-    { "source": "/pre-wedding-photography", "destination": "/pre-wedding-photography-ponnur.html" },
-    { "source": "/candid-photography", "destination": "/candid-photography-ponnur.html" },
-    { "source": "/cinematic-wedding-films", "destination": "/cinematic-wedding-films-ponnur.html" },
-    { "source": "/baby-photography", "destination": "/baby-photography-ponnur.html" },
-    { "source": "/maternity-photography", "destination": "/maternity-photography-ponnur.html" },
-    { "source": "/engagement-photography", "destination": "/engagement-photography-ponnur.html" },
-    { "source": "/birthday-photography", "destination": "/birthday-photography-ponnur.html" },
-    { "source": "/corporate-photography", "destination": "/corporate-photography-ponnur.html" }
+    { "source": "/wedding-photography", "destination": "/wedding-photography-ponnur" },
+    { "source": "/pre-wedding-photography", "destination": "/pre-wedding-photography-ponnur" },
+    { "source": "/candid-photography", "destination": "/candid-photography-ponnur" },
+    { "source": "/cinematic-wedding-films", "destination": "/cinematic-wedding-films-ponnur" },
+    { "source": "/baby-photography", "destination": "/baby-photography-ponnur" },
+    { "source": "/maternity-photography", "destination": "/maternity-photography-ponnur" },
+    { "source": "/engagement-photography", "destination": "/engagement-photography-ponnur" },
+    { "source": "/birthday-photography", "destination": "/birthday-photography-ponnur" },
+    { "source": "/corporate-photography", "destination": "/corporate-photography-ponnur" }
   ],
   "headers": [
     {
